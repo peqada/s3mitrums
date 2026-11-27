@@ -6,7 +6,6 @@
 
 DHT dht(DHTPIN, DHTTYPE);
 
-#include <Arduino.h>
 
 void setup()
 {
